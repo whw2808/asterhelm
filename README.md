@@ -65,6 +65,7 @@ node server/control.mjs get TASK_ID
 
 ## 使用与维护
 
+- [项目交接指南](docs/HANDOFF.md) · 项目结构、服务端和 Android 源码、项目介绍、主页源码及维护状态
 - [自托管指南](docs/self-hosting.md) · 部署服务端、接入模型、建立设备信任与手机配对
 - [Android 构建指南](android/README.md) · 为自己的服务地址构建和安装客户端
 - [展示页源码](docs/showcase/index.html)
